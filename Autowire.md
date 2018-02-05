@@ -7,6 +7,6 @@ private CustomerRepository customerRepository;
 
 if we rename the setter as setX insted of setCustomerRepository it will throw an error
 
-public setFoo(CustomerRepository customerRepository){
-this.customerRepository = customerRepository;
-}
+`public setFoo(CustomerRepository customerRepository){`     
+`this.customerRepository = customerRepository;`    
+`}`
